@@ -164,7 +164,7 @@ where gender = 'Female';
 -- changing cc to Credit Card
 update sales_store 
 set payment_mode = 'Credit Card'
-WHERE payment_mode = 'CC';
+where payment_mode = 'CC';
 
 
 -- Completed data cleaning **********************************************
