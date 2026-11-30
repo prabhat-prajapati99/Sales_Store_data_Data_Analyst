@@ -192,7 +192,7 @@ limit 5;
 
 -- Q2. - Which products are most frequently cancelled?
 select 
-    product_name, COUNT(*) AS total_cancelled_order
+    product_name, count(*) AS total_cancelled_order
 from sales_store
 where
     status = 'cancelled'
