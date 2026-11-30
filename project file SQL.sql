@@ -78,7 +78,7 @@ select
     *
 from sales_store
 where
-    transaction_id IS null
+    transaction_id is null
         OR customer_id is null
         OR customer_name IS null
         OR customer_age IS null
