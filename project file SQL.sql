@@ -260,7 +260,7 @@ select
     product_category,
     FORMAT(COUNT(CASE WHEN status = 'cancelled' THEN 1 END)
     / COUNT(*) * 100,2) AS cancelled_percent
-FROM sales_store
+from sales_store
 GROUP BY product_category
 ORDER BY CANCELLED_PERCENT DESC;
 
