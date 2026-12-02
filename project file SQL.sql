@@ -256,7 +256,7 @@ order BY SUM(price * quantity) desc;
 
 -- Q6. What is the return/cancellation rate per product category?
 -- cancellation
-SELECT 
+select 
     product_category,
     FORMAT(COUNT(CASE WHEN status = 'cancelled' THEN 1 END)
     / COUNT(*) * 100,2) AS cancelled_percent
