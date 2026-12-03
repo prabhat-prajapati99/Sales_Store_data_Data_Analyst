@@ -243,7 +243,7 @@ limit 5;
 
 ----------------------------------------------------------------------------------------
 -- Q5. Which product categories generate the highest revenve?
-SELECT 
+select 
     product_category,
     FORMAT(SUM(price * quantity), 'C0') AS Revenue
 from sales_store
