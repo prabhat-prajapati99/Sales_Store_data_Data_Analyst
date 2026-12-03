@@ -319,7 +319,7 @@ order by total_purches desc;
     SUM(price * quantity) AS total_sales,
     SUM(quantity) AS total_quantity
 from sales_store
-GROUP BY YEAR(purchase_date) , MONTH(purchase_date)
+group BY YEAR(purchase_date) , MONTH(purchase_date)
 order BY years , months;  
 
 -- Business Problem: Sales fluctuations go unnoticed.
