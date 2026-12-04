@@ -210,7 +210,7 @@ with cte as (
 select *,
 	case 
 		when hour(time_of_purchase) between 0 and 5 then 'NIGHT'
-        when HOUR(time_of_purchase) between 6 and 11 then 'MORNING'
+        when hour(time_of_purchase) between 6 and 11 then 'MORNING'
         when hour(time_of_purchase) between 12 and 17 then 'AFTERNOON'
         when hour(time_of_purchase) between 18 and 23 then 'EVENING'
 	end as time_of_day 
