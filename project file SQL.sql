@@ -79,7 +79,7 @@ select
 from sales_store
 where
     transaction_id is null
-        OR customer_id is null
+        or customer_id is null
         OR customer_name IS null
         OR customer_age IS null
         OR gender IS null
