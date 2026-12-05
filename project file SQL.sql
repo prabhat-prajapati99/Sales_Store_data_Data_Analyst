@@ -31,7 +31,7 @@ create table sales_store (
 select 
     TRANSACTION_ID, COUNT(*) AS Number_of_Transctions
 from sales
-GROUP BY tRANSACTION_ID
+group BY tRANSACTION_ID
 having count(tRANSACTION_ID) > 1;
 
 -- this is duplicate values 
