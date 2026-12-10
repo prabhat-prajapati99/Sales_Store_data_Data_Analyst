@@ -258,7 +258,7 @@ order BY SUM(price * quantity) desc;
 -- cancellation
 select 
     product_category,
-    FORMAT(COUNT(CASE WHEN status = 'cancelled' THEN 1 END)
+    FORMAT(count(CASE WHEN status = 'cancelled' THEN 1 END)
     / COUNT(*) * 100,2) AS cancelled_percent
 from sales_store
 group BY product_category
