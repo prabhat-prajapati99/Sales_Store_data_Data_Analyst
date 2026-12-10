@@ -262,7 +262,7 @@ select
     / COUNT(*) * 100,2) AS cancelled_percent
 from sales_store
 group BY product_category
-order BY CANCELLED_PERCENT DESC;
+order BY CANCELLED_PERCENT desc;
 
 
 -- return
