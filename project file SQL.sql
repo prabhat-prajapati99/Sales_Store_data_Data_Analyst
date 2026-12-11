@@ -82,7 +82,7 @@ where
         or customer_id is null
         OR customer_name IS null
         OR customer_age IS null
-        OR gender IS null
+        or gender IS null
         OR product_id is null
         OR product_name IS null
         OR product_category IS null
