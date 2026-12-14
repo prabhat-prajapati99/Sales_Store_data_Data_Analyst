@@ -67,7 +67,7 @@ where
 -- we have 2 header is incorrect
 -- 1st is qunity
 alter table sales_store
-RENAME colUMN qunity to quantity;
+RENAME column qunity to quantity;
 
 -- 2nd is prce
 ALter table sales_store
