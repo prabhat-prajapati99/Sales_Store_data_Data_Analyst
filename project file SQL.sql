@@ -266,7 +266,7 @@ order BY CANCELLED_PERCENT desc;
 
 
 -- return
-SELECT 
+select 
     product_category,
     format(count(CASE WHEN status = 'returned' THEN 1 end) / COUNT(*) * 100,2) AS returned_percent
 from sales_store
