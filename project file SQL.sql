@@ -53,7 +53,7 @@ where
     TRANSACTION_ID in ('TXN240646' , 'TXN342128', 'TXN855235', 'TXN981773'); 
 
 -- Deleting duplicate values 
-with cte as ( 
+WITH cte as ( 
  select * ,
     ROW_NUMBER() over(partition by TRANSACTION_ID order by TRANSACTION_ID) as Row_num
 from sales)
