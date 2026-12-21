@@ -17,7 +17,7 @@ create table sales_store (
     qunity int,
     prce FLOAT,
     payment_mode VARCHAR(15),
-    purchase_date DATE,
+    purchase_date date,
     time_of_purchase time,
     status VARCHAR(15)
 );
