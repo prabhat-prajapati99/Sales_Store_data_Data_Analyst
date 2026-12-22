@@ -314,7 +314,7 @@ order by total_purches desc;
 -- Q 9. - What is the monthly sales trend?
 
  select 
-    YEAR(purchase_date) AS Years,
+    year(purchase_date) AS Years,
     MONTH(purchase_date) AS months,
     SUM(price * quantity) AS total_sales,
     SUM(quantity) AS total_quantity
