@@ -268,7 +268,7 @@ order BY CANCELLED_PERCENT desc;
 -- return
 select 
     product_category,
-    format(count(CASE WHEN status = 'returned' THEN 1 end) / COUNT(*) * 100,2) AS returned_percent
+    format(count(case WHEN status = 'returned' THEN 1 end) / COUNT(*) * 100,2) AS returned_percent
 from sales_store
 group by product_category
 order by returned_percent desc;
