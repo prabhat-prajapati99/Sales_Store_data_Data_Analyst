@@ -43,7 +43,7 @@ having count(tRANSACTION_ID) > 1;
 -- to show all data to duplicate
 with cte as ( 
  select * ,
-    ROW_NUMBER() over(partition by TRANSACTION_ID order by TRANSACTION_ID) as Row_number
+    row_NUMBER() over(partition by TRANSACTION_ID order by TRANSACTION_ID) as Row_number
 From sales_store)
 
 select 
