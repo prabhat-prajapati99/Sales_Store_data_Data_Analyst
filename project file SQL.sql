@@ -139,7 +139,7 @@ where customer_id = 'CUST1003';
 
 update sales_store 
 set 
-    customer_name = 'Mahika Saini',
+    customer_Name = 'Mahika Saini',
     customer_age = 35,
     gender = 'Male'
 where
