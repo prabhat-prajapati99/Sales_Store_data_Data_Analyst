@@ -177,7 +177,7 @@ where payment_mode = 'CC';
 
 -- Q1. - What are the top 5 most selling produers by quantity
 select 
-    product_name, SUM(quantity) AS Total_quantity_sold
+    product_name, SUM(quantity) as Total_quantity_sold
 from sales_store
 where
     status = 'delivered'
