@@ -87,8 +87,8 @@ where
         OR product_name IS null
         OR product_category IS null
         OR quantity IS null
-        OR price is null
-        OR payment_mode is null
+        or price is null
+        or payment_mode is null
         OR purchase_date IS null
         or time_of_purchase is null
         or status is null;
