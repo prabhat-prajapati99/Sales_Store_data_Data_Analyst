@@ -89,7 +89,7 @@ where
         OR quantity IS null
         or price is null
         or payment_mode is null
-        OR purchase_date IS null
+        or purchase_date IS null
         or time_of_purchase is null
         or status is null;
 
