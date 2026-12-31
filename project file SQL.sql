@@ -1,5 +1,5 @@
 -- creating schema Select
-CREATE SCHEMA project;
+CREATE schema project;
 
 use project;
 
