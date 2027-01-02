@@ -85,7 +85,7 @@ where
         or gender IS null
         OR product_id is null
         OR product_name IS null
-        OR product_category IS null
+        or product_category IS null
         OR quantity IS null
         or price is null
         or payment_mode is null
